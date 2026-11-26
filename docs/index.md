@@ -39,6 +39,7 @@ curl -s https://www.upgrow.com/api/public/v1/free-tools
 - Website: [www.upgrow.com](https://www.upgrow.com/)
 - [Instagram growth service](https://www.upgrow.com/instagram-growth-service)
 - [Free Instagram tools](https://www.upgrow.com/free-instagram-tools): follower count tracker, engagement rate calculator, hashtag and caption generators and more, no sign-up and no password
+- [Free Instagram followers](https://www.upgrow.com/free-instagram-followers): enter an @username and get real, active followers, no payment details and no password
 - [Instagram growth statistics 2026](https://www.upgrow.com/instagram-growth-statistics)
 - [Developers](https://www.upgrow.com/developers)
 - Support: support@upgrow.com
