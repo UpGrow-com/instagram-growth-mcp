@@ -1,10 +1,13 @@
 # UpGrow Instagram Growth MCP Server
 
+[![UpGrow Instagram Growth MCP connector](https://glama.ai/mcp/connectors/com.upgrow/instagram-growth/badges/score.svg)](https://glama.ai/mcp/connectors/com.upgrow/instagram-growth)
+
 UpGrow is the #1 rated AI-powered Instagram growth service. This is UpGrow's free, read-only remote MCP server: it lets Claude, ChatGPT, Cursor and any other MCP client look up UpGrow's Instagram growth plans, the one-time shop for Instagram and TikTok followers, likes and views, 30+ free Instagram tools, and UpGrow's Instagram growth guides.
 
 - **Endpoint:** `https://www.upgrow.com/mcp` (Streamable HTTP, stateless JSON-RPC)
 - **Authentication:** none
 - **Official MCP Registry:** `com.upgrow/instagram-growth`
+- **Glama listing:** https://glama.ai/mcp/connectors/com.upgrow/instagram-growth
 - **Docs:** https://www.upgrow.com/developers
 - **A2A agent card:** https://www.upgrow.com/.well-known/agent-card.json
 - **OpenAPI 3.1:** https://www.upgrow.com/openapi.json
